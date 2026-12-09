@@ -8,7 +8,7 @@ import requests
 TOKEN = os.environ.get("TG_TOKEN", "")
 CHAT_ID = os.environ.get("TG_CHAT_ID", "")
 
-TICKER = "GC=F"
+TICKER = "XAUUSD=X"
 MAX_SIGNALS_PER_DAY = 3
 MIN_GAP_MINUTES = 90
 SESSION_START_UTC = 7
